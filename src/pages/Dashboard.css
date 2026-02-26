@@ -1,0 +1,270 @@
+.dashboard {
+    padding-top: 40px;
+    padding-bottom: 80px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 32px;
+}
+
+.dashboard-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.user-profile-summary {
+    padding: 24px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: white;
+}
+
+.name-meta {
+    display: flex;
+    flex-direction: column;
+}
+
+.name-meta .name {
+    font-weight: 700;
+    font-size: 1.125rem;
+}
+
+.name-meta .role {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.reputation-meter {
+    margin-bottom: 24px;
+}
+
+.rep-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.rep-bar-base {
+    height: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.rep-bar-fill {
+    height: 100%;
+    background: linear-gradient(to right, var(--accent-primary), var(--accent-secondary));
+}
+
+.stats-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.quick-stats {
+    padding: 24px;
+}
+
+.sidebar-title {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    letter-spacing: 0.05em;
+    margin-bottom: 20px;
+}
+
+.mini-stat {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.mini-val {
+    display: flex;
+    flex-direction: column;
+}
+
+.mini-val span {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.mini-val strong {
+    font-size: 1.125rem;
+}
+
+.dashboard-main {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.dashboard-section h2 {
+    margin-bottom: 24px;
+}
+
+.portfolio-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.idea-row {
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.idea-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.idea-name {
+    font-weight: 700;
+    font-size: 1.125rem;
+}
+
+.idea-meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.status-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.status-tag.public {
+    color: var(--accent-primary);
+}
+
+.status-tag.private {
+    color: var(--warning);
+}
+
+.idea-stats {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.v-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.v-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.v-val {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 0.875rem;
+}
+
+.activity-list {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.activity-item {
+    display: flex;
+    gap: 16px;
+    position: relative;
+}
+
+.act-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--accent-primary);
+    margin-top: 6px;
+    box-shadow: 0 0 10px var(--accent-primary);
+}
+
+.act-content p {
+    font-size: 0.9375rem;
+    color: var(--text-secondary);
+}
+
+.act-time {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+@media (max-width: 1000px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-sidebar {
+        order: 2;
+    }
+
+    .dashboard-main {
+        order: 1;
+    }
+}
+
+@media (max-width: 600px) {
+    .idea-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .idea-stats {
+        width: 100%;
+        justify-content: space-between;
+        padding-top: 16px;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+}
